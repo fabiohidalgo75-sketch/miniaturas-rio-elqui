@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evaluación técnico-económica · Miniaturas Elqui</title>
+<meta name="description" content="Cómo se forma el precio de referencia del servicio: cinco partidas que confluyen como un río.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/ficha.css">
+<style>
+/* Lámina para presentar. Cifras: tesis final, §3.7.4, tablas 49, 53 y 54. El ancho de cada brazo es proporcional a su monto. */
+.lamina { max-width: 1500px; margin: 0 auto; padding: clamp(14px, 3vw, 32px); }
+body.embed .lamina { padding: 0; max-width: none; }
+body:not(.embed) .marco-wrap { max-width: calc((100vh - 130px) * 16 / 9); }
+.top .volver { margin-right: auto; }
+.marco svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.marco:fullscreen svg { position: static; }
+.t { font: 700 38px var(--serif); fill: var(--tinta); }
+.n { font: 500 22px var(--sans); fill: var(--tinta); text-anchor: end; }
+.v { font: 500 20px var(--mono); fill: var(--suave); text-anchor: end; }
+.p { font: 700 74px var(--serif); fill: #071012; text-anchor: middle; font-variant-numeric: lining-nums; }
+.s { font: 600 22px var(--sans); fill: #071012; text-anchor: middle; }
+.e { font: 500 22px var(--sans); fill: var(--suave); text-anchor: middle; }
+.corriente path { fill: none; stroke: #fff; stroke-opacity: .28; stroke-width: 1.5; stroke-linecap: round; stroke-dasharray: 26 94; animation: corre 5s linear infinite; }
+.corriente path:nth-child(2n) { animation-duration: 6.5s; }
+.partidas g { animation: entra .6s calc(var(--i) * .16s) ease-out both; }
+#corte rect { transform-origin: 392px 0; animation: avanza 2.6s .7s cubic-bezier(.45, 0, .2, 1) both; }
+.precio { animation: entra .8s 2.5s ease-out both; }
+@keyframes corre { to { stroke-dashoffset: -240; } }
+@keyframes entra { from { opacity: 0; } }
+@keyframes avanza { from { transform: scaleX(0); } }
+body.fija .marco * { animation: none !important; }
+</style>
+</head>
+<body style="--c:#46aecf">
+<header class="top">
+  <a class="volver" href="index.html">← Miniaturas</a>
+  <button class="btn" id="b-r" title="Tecla R">↻ Reiniciar</button>
+  <button class="btn" id="b-f" title="Tecla F">⛶ Pantalla completa</button>
+</header>
+<main class="lamina">
+  <div class="marco-wrap"><div class="marco" id="marco">
+    <svg viewBox="0 0 1280 720" role="img" aria-labelledby="tit des">
+      <title id="tit">Evaluación técnico-económica</title>
+      <desc id="des">Honorarios: $3.218.022; Licencias e imágenes: $920.138; Instrumental y terreno: $559.865; Administración: $80.241; Utilidad (10 %): $477.827. Precio de referencia: $5.256.093 CLP. 3 profesionales, 240 horas, 1 mes.</desc>
+      <defs><linearGradient id="g0" gradientUnits="userSpaceOnUse" x1="392" x2="850" y1="0" y2="0"><stop offset=".35" stop-color="#e0a24f"/><stop offset="1" stop-color="#46aecf"/></linearGradient><linearGradient id="g1" gradientUnits="userSpaceOnUse" x1="392" x2="850" y1="0" y2="0"><stop offset=".35" stop-color="#9d8ee0"/><stop offset="1" stop-color="#46aecf"/></linearGradient><linearGradient id="g2" gradientUnits="userSpaceOnUse" x1="392" x2="850" y1="0" y2="0"><stop offset=".35" stop-color="#47a87c"/><stop offset="1" stop-color="#46aecf"/></linearGradient><linearGradient id="g3" gradientUnits="userSpaceOnUse" x1="392" x2="850" y1="0" y2="0"><stop offset=".35" stop-color="#a9bcc0"/><stop offset="1" stop-color="#46aecf"/></linearGradient><linearGradient id="g4" gradientUnits="userSpaceOnUse" x1="392" x2="850" y1="0" y2="0"><stop offset=".35" stop-color="#e0533a"/><stop offset="1" stop-color="#46aecf"/></linearGradient><clipPath id="corte"><rect x="392" y="0" width="888" height="720"/></clipPath></defs>
+      <text class="t" x="56" y="76">Evaluación técnico-económica</text>
+      <g clip-path="url(#corte)"><path fill="url(#g0)" d="M392 136.0C621.0 136.0 621.0 270.0 850 270.0H1300V417.3H850C621.0 416.9 621.0 282.9 392 282.9Z"/><path fill="url(#g1)" d="M392 344.9C621.0 344.9 621.0 416.9 850 416.9H1300V459.4H850C621.0 459.0 621.0 387.0 392 387.0Z"/><path fill="url(#g2)" d="M392 449.0C621.0 449.0 621.0 459.0 850 459.0H1300V484.9H850C621.0 484.5 621.0 474.5 392 474.5Z"/><path fill="url(#g3)" d="M392 536.5C621.0 536.5 621.0 484.5 850 484.5H1300V488.6H850C621.0 488.2 621.0 540.2 392 540.2Z"/><path fill="url(#g4)" d="M392 602.2C621.0 602.2 621.0 488.2 850 488.2H1300V510.4H850C621.0 510.0 621.0 624.0 392 624.0Z"/><g class="corriente"><path d="M392 172.7C621.0 172.7 621.0 306.7 850 306.7"/><path d="M392 209.5C621.0 209.5 621.0 343.5 850 343.5"/><path d="M392 246.2C621.0 246.2 621.0 380.2 850 380.2"/><path d="M392 365.9C621.0 365.9 621.0 437.9 850 437.9"/><path d="M392 461.7C621.0 461.7 621.0 471.7 850 471.7"/><path d="M392 613.1C621.0 613.1 621.0 499.1 850 499.1"/></g></g>
+      <g class="partidas"><g style="--i:0"><text class="n" x="368" y="204.5">Honorarios</text><text class="v" x="368" y="232.5">$3.218.022</text></g><g style="--i:1"><text class="n" x="368" y="360.9">Licencias e imágenes</text><text class="v" x="368" y="388.9">$920.138</text></g><g style="--i:2"><text class="n" x="368" y="456.7">Instrumental y terreno</text><text class="v" x="368" y="484.7">$559.865</text></g><g style="--i:3"><text class="n" x="368" y="533.3">Administración</text><text class="v" x="368" y="561.3">$80.241</text></g><g style="--i:4"><text class="n" x="368" y="608.1">Utilidad (10 %)</text><text class="v" x="368" y="636.1">$477.827</text></g></g>
+      <g class="precio"><text class="p" x="1040" y="402">$5.256.093</text><text class="s" x="1040" y="444">Precio de referencia, CLP</text>
+      <text class="e" x="1040" y="562">3 profesionales · 240 horas · 1 mes</text></g>
+    </svg>
+  </div></div>
+</main>
+<script>
+(function () {
+  "use strict";
+  const q = new URLSearchParams(location.search), marco = document.getElementById("marco");
+  if (q.get("embed") === "1") document.body.classList.add("embed");
+  if (q.get("fija") === "1") document.body.classList.add("fija");
+  const reiniciar = () => { const s = marco.querySelector("svg"); s.replaceWith(s.cloneNode(true)); };
+  const pantalla = () => { if (document.fullscreenElement) document.exitFullscreen(); else if (marco.requestFullscreen) marco.requestFullscreen(); };
+  document.getElementById("b-r").onclick = reiniciar;
+  document.getElementById("b-f").onclick = pantalla;
+  document.addEventListener("keydown", (e) => {
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    const k = e.key.toLowerCase();
+    if (k === "r") reiniciar(); else if (k === "f") pantalla();
+  });
+})();
+</script>
+</body>
+</html>
